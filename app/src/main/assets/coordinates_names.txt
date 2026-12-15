@@ -1,0 +1,122 @@
+Entrance
+Main Entrance
+Table Tennis
+Security Office
+Canteen
+Canteen Seating Area
+Language Room
+Staff Room
+Class Room A-1
+Class Room A-2
+Class Room A-3
+Class Room A-4
+Staff Room Arts-3
+Girls Common Room
+Class Room A-5
+Staff Room Arts-2
+Staff Room Arts-1
+Class Room A-6
+Class Room A-7
+Class Room A-8
+Class Room A-9
+Class Room A-10
+Class Room A-11
+Boys Common Room
+Gymnasium
+N.C.C Room
+N.S.S Room
+Sport Exchange
+Stationary
+Meeting Room
+Class Room C-6
+Class Room C-5
+Class Room C-4
+Class Room C-3
+Class Room C-2
+Class Room C-1
+Staff Room-1
+Staff Room-2
+Class Room C-13
+MSC Mathematics Laboratory
+Class Room C-12
+Class Room C-11
+Class Room C-10
+Class Room C-9
+Store Room-1
+Class Room C-8
+Class Room C-7
+Office
+Exam Hall
+Administration Store
+Non-Teaching common room
+Administration office
+Principle Office
+Counselor Room
+Vice Principal-2
+Chemistry store-2
+Chemistry lab 1
+Preparation Room
+Fuming CH
+Chemistry Lab-2
+Classroom-S1
+Classroom-S2
+Chemistry Staff Room 2
+Chemistry Staff Room 1
+Classroom-S3
+Chemistry Store/Room
+Chemistry Lab 
+Common Room
+Staff & Store Room
+Class Room-S5
+Preparation Room Zoology
+Store Room 2
+Zoology Lab 2
+Class Room S7
+Zoology department
+Zoology StaffRoom
+Geography Staff Room
+Geography Resource Room
+Store Room-3
+Biotech Lab
+Class Room S4
+Library
+Research centre
+Mcom Staff Room
+M.COM Conference Room
+DR.P.A.Patil
+M.COM-I
+M.COM-III
+M.COM-II
+DR.Sathish H.O.D P.G. Dept of Commerce & Research
+Dept of Physics
+Physics Lab-1
+Physics Classroom
+Physics HOD Room
+Physics Lab-2
+Conference Room
+Class Room H-3
+Class Room H-2
+Class Room H-1
+Class Room H-4
+Botany Lab-1
+Botany Lab-2
+Botany Staff Room
+Washroom for Teachers
+Washroom for Professors
+Botany Lab-3
+Konkani Department
+TY Botany Class Room
+Computer science Staff Room
+Computer Science Class Room
+Computer Science lab-3
+Computer Science lab-2
+Computer Science lab-1
+Auditorium
+Ground
+two_wheeler_parking1
+two_wheeler_parking2
+two_wheeler_parking3
+two_wheeler_parking4
+two_wheeler_parking5
+four_wheeler_parking1
+four_wheeler_parking2

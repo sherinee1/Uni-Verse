@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <drawable name="outlinemap" />
+    <drawable name="scig" />
+    <drawable name="comgd" />
+    <drawable name="artsg" />
+    <drawable name="botany" />
+    <drawable name="physicsg" />
+</resources>

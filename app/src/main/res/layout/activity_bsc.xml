@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/bgColor">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Image Container with Overlay -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="180dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/bsc_banner" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/overlayDark" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Welcome to BSc"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:gravity="center"
+                android:padding="12dp"
+                android:layout_gravity="center"/>
+        </FrameLayout>
+
+        <!-- About BSc Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_corner"
+            android:padding="16dp"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📚 About BSc"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/textPrimary"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Spacious, well-equipped classrooms, advanced laboratories, and experienced lecturers make the BSc program stand out. Enjoy a vibrant learning environment with cutting-edge resources!"
+                android:textSize="16sp"
+                android:textColor="@color/textSecondary"
+                android:lineSpacingExtra="4dp"/>
+        </LinearLayout>
+
+        <!-- BSc Classes -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏫 BSc Classes"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/textPrimary"
+            android:paddingTop="16dp"/>
+
+        <!-- Horizontal ScrollView for BSc Classes -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/class_botany"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_botany"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_cs"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_cs"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_physics"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_physics"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_physics2"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_physics2"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_physics3"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_physics3"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_zoo"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_zoo"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_chem"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_chem"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- BSc Labs -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔬 BSc Labs"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/textPrimary"
+            android:paddingTop="16dp"/>
+
+        <!-- Horizontal ScrollView for BSc Labs -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/lab_cs"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/lab_cs"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/lab_cs2"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/lab_cs2"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/lab_cs3"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/lab_cs3"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/lab_physics"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/lab_physics"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/lab_physics2"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/lab_physics2"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/lab_botany"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/lab_botany"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/lab_botany2"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/lab_botany2"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/lab_botany3"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/lab_botany3"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+    </LinearLayout>
+</ScrollView>

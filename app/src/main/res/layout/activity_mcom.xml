@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bgColor"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Banner -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="180dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/mcom_banner" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/overlayDark" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Welcome to MCom"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:gravity="center"
+                android:padding="12dp"
+                android:layout_gravity="center"/>
+        </FrameLayout>
+
+        <!-- About Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_corner"
+            android:padding="16dp"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📘 About MCom"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/textPrimary"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="The Master of Commerce (MCom) program is designed to enhance knowledge in finance, accounting, and business management. It equips students for careers in academia, banking, or corporate sectors through analytical and strategic coursework."
+                android:textSize="16sp"
+                android:textColor="@color/textSecondary"
+                android:lineSpacingExtra="4dp"/>
+        </LinearLayout>
+
+        <!-- Class Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏫 MCom Classrooms"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/textPrimary"
+            android:paddingTop="16dp"/>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/class_mcom"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_mcom"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_mcom2"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_mcom2"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_mcom3"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_mcom3"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_mcom4"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_mcom4"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_mcom5"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_mcom5"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_mcom6"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_mcom6"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_mcom7"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_mcom7"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+
+    </LinearLayout>
+</ScrollView>

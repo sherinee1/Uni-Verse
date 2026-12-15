@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_notices"
+        android:icon="@drawable/ic_notice"
+        android:title="Notices" />
+
+    <item
+        android:title="" />
+
+    <item
+        android:id="@+id/nav_onlinemap"
+        android:icon="@drawable/ic_onlinemap"
+        android:title="Online Map" />
+
+
+    <item
+        android:id="@+id/nav_offlinemap"
+        android:icon="@drawable/ic_offlinemap"
+        android:title="Offline Map" />
+
+</menu>

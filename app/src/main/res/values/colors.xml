@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="darkblue">#192441</color>
+    <color name="light_blue_bg">#E3F2FD</color>
+    <color name="dark_blue">#192441</color>
+    <color name="nav_background">#F0F0F8</color> <!-- Soft light blue-gray -->
+    <color name="nav_item_selected">#1A237E</color> <!-- Indigo Dark -->
+    <color name="nav_item_unselected">#757575</color> <!-- Medium gray -->
+    <color name="orange">#FF6E40</color>
+    <color name="red">#FF0000</color>
+    <color name="yellow">#FFD600</color>  <!-- Yellow for 3 stars -->
+    <color name="green">#4CAF50</color>  <!-- Green for 4 & 5 stars -->
+        <color name="cardBg">#192441</color> <!-- Dark Blue -->
+        <color name="bgColor">#FFFFFF</color> <!-- White Background -->
+    <color name="overlayDark">#99101A30</color> <!-- 60% Transparent Dark Blue -->
+    <color name="textPrimary">#000000</color> <!-- Black Text -->
+    <color name="textSecondary">#444444</color> <!-- Dark Gray for better readability -->
+
+
+
+
+
+</resources>

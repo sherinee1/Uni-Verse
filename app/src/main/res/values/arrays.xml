@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Class Options -->
+    <string-array name="class_options">
+        <item>Select Class</item>
+        <item>BSc</item>
+        <item>BA</item>
+        <item>BCom</item>
+        <item>MCom</item>
+    </string-array>
+
+    <!-- Year Options -->
+    <string-array name="year_options">
+        <item>Select Year</item>
+        <item>FY</item>
+        <item>SY</item>
+        <item>TY</item>
+    </string-array>
+</resources>

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Principal's Photo -->
+        <ImageView
+            android:id="@+id/principalImage"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="Principal Photo"
+            android:scaleType="centerCrop"
+            android:src="@drawable/principle_image" />
+
+        <!-- Principal's Name -->
+        <TextView
+            android:id="@+id/principalName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dr. Pravina Kerkar"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <!-- Principal's Designation -->
+        <TextView
+            android:id="@+id/principalDesignation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Principal\nGovernment College of Arts, Science and Commerce, Quepem, Goa"
+            android:textColor="#555555"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:textAlignment="center" />
+
+        <!-- Line Separator -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:color/darker_gray" />
+
+        <!-- Vice Principal's Section -->
+        <ImageView
+            android:id="@+id/vicePrincipalImage"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="Vice Principal Photo"
+            android:scaleType="centerCrop"
+            android:src="@drawable/vice" />
+
+        <TextView
+            android:id="@+id/vicePrincipalName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ms. Mehtab Bhukari"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/vicePrincipalDesignation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vice Principal\nGovernment College of Arts, Science and Commerce, Quepem, Goa"
+            android:textColor="#555555"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:textAlignment="center" />
+
+        <!-- Line Separator -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:color/darker_gray" />
+
+        <!-- Three Columns: Arts, Science, Commerce -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:weightSum="3">
+
+            <!-- Arts Section -->
+            <LinearLayout
+                android:id="@+id/artsSection"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/artsImage"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:contentDescription="Arts Section"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ba_image" />
+
+                <TextView
+                    android:id="@+id/artsText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Arts"
+                    android:textColor="#000000"
+                    android:textSize="18sp"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <!-- Science Section -->
+            <LinearLayout
+                android:id="@+id/scienceSection"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/scienceImage"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:contentDescription="Science Section"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/bsc_image" />
+
+                <TextView
+                    android:id="@+id/scienceText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Science"
+                    android:textColor="#000000"
+                    android:textSize="18sp"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <!-- Commerce Section -->
+            <LinearLayout
+                android:id="@+id/commerceSection"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/commerceImage"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:contentDescription="Commerce Section"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/bcom_image" />
+
+                <TextView
+                    android:id="@+id/commerceText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Commerce"
+                    android:textColor="#000000"
+                    android:textSize="18sp"
+                    android:gravity="center" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Line Separator -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:color/darker_gray" />
+
+        <!-- Office Members Section -->
+        <LinearLayout
+            android:id="@+id/officeMemberSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/officeMemberTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Office Members"
+                android:textColor="#000000"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Office Member Photo -->
+            <ImageView
+                android:id="@+id/officeMemberImage"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:contentDescription="Office Member"
+                android:scaleType="centerCrop"
+                android:src="@drawable/officemembers" />
+
+            <!-- Office Member Name -->
+
+            <!-- Office Member Designation -->
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

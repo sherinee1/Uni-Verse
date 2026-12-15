@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- FY Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FY Timetable"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:padding="8dp" />
+
+        <!-- FY Timetable ImageView (Blank) -->
+        <ImageView
+            android:id="@+id/img_fy_timetable"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:background="#D3D3D3"
+            android:scaleType="fitCenter" />
+
+        <!-- SY Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SY Timetable"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:padding="8dp" />
+
+        <!-- SY Timetable ImageView (Blank) -->
+        <ImageView
+            android:id="@+id/img_sy_timetable"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:background="#D3D3D3"
+            android:scaleType="fitCenter" />
+
+        <!-- TY Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TY Timetable"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:padding="8dp" />
+
+        <!-- TY Timetable ImageView (Blank) -->
+        <ImageView
+            android:id="@+id/img_ty_timetable"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:background="#D3D3D3"
+            android:scaleType="fitCenter" />
+
+    </LinearLayout>
+</ScrollView>

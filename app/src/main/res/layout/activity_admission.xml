@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/light_blue_bg">
+
+    <TextView
+        android:id="@+id/flyerText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📢 Click here for Admission Info 2025-26"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:singleLine="true"
+        android:ellipsize="marquee"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:scrollHorizontally="true"
+        android:gravity="center"
+        android:background="@color/dark_blue"
+        android:onClick="openFlyer" />
+
+
+
+
+    <!-- Admissions Icon -->
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/ic_admission"
+        android:contentDescription="Admissions Icon"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Admissions Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Admissions Open!"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Short Admission Info -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Get all the details on admission procedures, eligibility, and deadlines on our website."
+        android:textSize="16sp"
+        android:textColor="#444444"
+        android:gravity="center"
+        android:padding="8dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- CardView for Website and Video Buttons -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="6dp"
+        android:background="@color/white"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tap below to visit our official admissions website:"
+                android:textSize="14sp"
+                android:textColor="@android:color/black"
+                android:paddingBottom="12dp"/>
+
+            <!-- Visit Website Button -->
+            <Button
+                android:id="@+id/btnVisitWebsite"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:text="Visit Website"
+                android:textSize="16sp"
+                android:textColor="@android:color/white"
+                android:padding="12dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="@color/dark_blue"/>
+
+            <Button
+                android:id="@+id/btnWatchVideo"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:text="Watch College Video"
+                android:textSize="16sp"
+                android:textColor="@android:color/white"
+                android:padding="12dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="@color/dark_blue" />
+
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Motivational Quote at the Bottom -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="“The future belongs to those who believe in the beauty of their dreams.”"
+        android:textSize="14sp"
+        android:textStyle="italic"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:paddingTop="12dp"/>
+</LinearLayout>

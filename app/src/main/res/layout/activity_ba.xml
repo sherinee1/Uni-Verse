@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/bgColor">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Banner -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="180dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ba_banner" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/overlayDark" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Welcome to BA"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:gravity="center"
+                android:padding="12dp"
+                android:layout_gravity="center"/>
+        </FrameLayout>
+
+        <!-- About BA Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_corner"
+            android:padding="16dp"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📖 About BA"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/textPrimary"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="The BA program offers a rich blend of literature, humanities, history, and social sciences. With a focus on critical thinking, cultural awareness, and communication, it empowers students to explore diverse perspectives and express themselves creatively."
+                android:textSize="16sp"
+                android:textColor="@color/textSecondary"
+                android:lineSpacingExtra="4dp"/>
+        </LinearLayout>
+
+        <!-- BA Classes -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏫 BA Classes"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/textPrimary"
+            android:paddingTop="16dp"/>
+
+        <!-- Horizontal ScrollView for BA Classes -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/class_literature"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_literature"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_history"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_history"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_psychology"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_psychology"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_marathi"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_marathi"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+
+                <ImageView
+                    android:id="@+id/class_sociology"
+                    android:layout_width="140dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/class_sociology"
+                    android:scaleType="centerCrop"
+                    android:layout_margin="8dp"
+                    android:background="@drawable/rounded_corner"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+    </LinearLayout>
+</ScrollView>

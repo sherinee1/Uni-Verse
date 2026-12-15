@@ -1,0 +1,1186 @@
+[
+    {
+        "name": "Entrance",
+        "bounds": {
+            "topLeft": [1543.99414, 10.18744],
+            "bottomRight": [1543.99414, 10.18744]
+        },
+        "floor": "Ground Floor",
+        "building": "main_block",
+        "type": "entrance"
+    },
+    {
+        "name": "Main Entrance",
+        "bounds": {
+            "topLeft": [805.49989, 218.64686],
+            "bottomRight": [805.49989, 218.64686]
+        },
+        "floor": "Ground Floor",
+        "building": "main_block",
+        "type": "entrance"
+    },
+    {
+        "name": "Table Tennis",
+        "bounds": {
+            "topLeft": [801.24994, 348.64687],
+            "bottomRight": [801.24994, 348.64687]
+        },
+        "floor": "Ground Floor",
+        "building": "main_block",
+        "type": "room"
+    },
+    {
+        "name": "Security Office",
+        "bounds": {
+            "topLeft": [842.5, 315],
+            "bottomRight": [842.5, 315]
+        },
+        "floor": "Ground Floor",
+        "building": "main_block",
+        "type": "room"
+    },
+    {
+        "name": "Canteen",
+        "bounds": {
+            "topLeft": [610.25, 323.5],
+            "bottomRight": [610.25, 323.5]
+        },
+        "floor": "Ground Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Canteen Seating Area",
+        "bounds": {
+            "topLeft": [622.75188, 345.89687],
+            "bottomRight": [622.75188, 345.89687]
+        },
+        "floor": "Ground Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Language Room",
+        "bounds": {
+            "topLeft": [695.50109, 346.14687],
+            "bottomRight": [695.50109, 346.14687]
+        },
+        "floor": "Ground Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Staff Room",
+        "bounds": {
+            "topLeft": [710.50093, 332.14687],
+            "bottomRight": [710.50093, 332.14687]
+        },
+        "floor": "Ground Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room A-1",
+        "bounds": {
+            "topLeft": [566.75353, 221.39686],
+            "bottomRight": [566.75353, 221.39686]
+        },
+        "floor": "First Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room A-2",
+        "bounds": {
+            "topLeft": [531.50391, 219.14686],
+            "bottomRight": [531.50391, 219.14686]
+        },
+        "floor": "First Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room A-3",
+        "bounds": {
+            "topLeft": [492.75433, 221.64686],
+            "bottomRight": [492.75433, 221.64686]
+        },
+        "floor": "First Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room A-4",
+        "bounds": {
+            "topLeft": [486.00440, 266.39687],
+            "bottomRight": [486.00440, 266.39687]
+        },
+        "floor": "First Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Staff Room Arts-3",
+        "bounds": {
+            "topLeft": [485.25441, 310.39687],
+            "bottomRight": [485.25441, 310.39687]
+        },
+        "floor": "First Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Girls Common Room",
+        "bounds": {
+            "topLeft": [493.75432, 342.89688],
+            "bottomRight": [493.75432, 342.89688]
+        },
+        "floor": "First Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room A-5",
+        "bounds": {
+            "topLeft": [523.25400, 349.89688],
+            "bottomRight": [523.25400, 349.89688]
+        },
+        "floor": "First Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Staff Room Arts-2",
+        "bounds": {
+            "topLeft": [581.00095, 345.64687],
+            "bottomRight": [581.00095, 345.64687]
+        },
+        "floor": "First Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Staff Room Arts-1",
+        "bounds": {
+            "topLeft": [589.50085, 326.39687],
+            "bottomRight": [589.50085, 326.39687]
+        },
+        "floor": "First Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room A-6",
+        "bounds": {
+            "topLeft": [438.50091, 226.64686],
+            "bottomRight": [438.50091, 226.64686]
+        },
+        "floor": "Second Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room A-7",
+        "bounds": {
+            "topLeft": [407.00126, 221.39686],
+            "bottomRight": [407.00126, 221.39686]
+        },
+        "floor": "Second Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room A-8",
+        "bounds": {
+            "topLeft": [371.25164, 223.39686],
+            "bottomRight": [371.25164, 223.39686]
+        },
+        "floor": "Second Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room A-9",
+        "bounds": {
+            "topLeft": [363.50173, 288.14687],
+            "bottomRight": [363.50173, 288.14687]
+        },
+        "floor": "Second Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room A-10",
+        "bounds": {
+            "topLeft": [371.25164, 343.89687],
+            "bottomRight": [371.25164, 343.89687]
+        },
+        "floor": "Second Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room A-11",
+        "bounds": {
+            "topLeft": [401.50111, 347.39687],
+            "bottomRight": [401.50111, 347.39687]
+        },
+        "floor": "Second Floor",
+        "building": "Arts_Building",
+        "type": "room"
+    },
+    {
+        "name": "Boys Common Room",
+        "bounds": {
+            "topLeft": [860.75, 341],
+            "bottomRight": [860.75, 341]
+        },
+        "floor": "Ground Floor",
+        "building": "main_block",
+        "type": "room"
+    },
+    {
+        "name": "Gymnasium",
+        "bounds": {
+            "topLeft": [902.74566, 345.89687],
+            "bottomRight": [902.74566, 345.89687]
+        },
+        "floor": "Ground Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "N.C.C Room",
+        "bounds": {
+            "topLeft": [943.75071, 347.39687],
+            "bottomRight": [943.75071, 347.39687]
+        },
+        "floor": "Ground Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "N.S.S Room",
+        "bounds": {
+            "topLeft": [940.75074, 338.39687],
+            "bottomRight": [940.75074, 338.39687]
+        },
+        "floor": "Ground Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Sport Exchange",
+        "bounds": {
+            "topLeft": [943.75071, 317.14687],
+            "bottomRight": [943.75071, 317.14687]
+        },
+        "floor": "Ground Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Stationary",
+        "bounds": {
+            "topLeft": [931.25084, 245.64686],
+            "bottomRight": [931.25084, 245.64686]
+        },
+        "floor": "Ground Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Meeting Room",
+        "bounds": {
+            "topLeft": [974.00038, 345.64687],
+            "bottomRight": [974.00038, 345.64687]
+        },
+        "floor": "First Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room C-6",
+        "bounds": {
+            "topLeft": [1030.24976, 349.39687],
+            "bottomRight": [1030.24976, 349.39687]
+        },
+        "floor": "First Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room C-5",
+        "bounds": {
+            "topLeft": [1063.74940, 348.14687],
+            "bottomRight": [1063.74940, 348.14687]
+        },
+        "floor": "First Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room C-4",
+        "bounds": {
+            "topLeft": [1071.24932, 285.39686],
+            "bottomRight": [1071.24932, 285.39686]
+        },
+        "floor": "First Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room C-3",
+        "bounds": {
+            "topLeft": [1061.74942, 228.39686],
+            "bottomRight": [1061.74942, 228.39686]
+        },
+        "floor": "First Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room C-2",
+        "bounds": {
+            "topLeft": [1020.49987, 226.14686],
+            "bottomRight": [1020.49987, 226.14686]
+        },
+        "floor": "First Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room C-1",
+        "bounds": {
+            "topLeft": [979.25032, 229.39686],
+            "bottomRight": [979.25032, 229.39686]
+        },
+        "floor": "First Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Staff Room-1",
+        "bounds": {
+            "topLeft": [1094.49907, 322.64687],
+            "bottomRight": [1094.49907, 322.64687]
+        },
+        "floor": "Second Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Staff Room-2",
+        "bounds": {
+            "topLeft": [1100.49900, 347.39687],
+            "bottomRight": [1100.49900, 347.39687]
+        },
+        "floor": "Second Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room C-13",
+        "bounds": {
+            "topLeft": [1140.24857, 351.39687],
+            "bottomRight": [1140.24857, 351.39687]
+        },
+        "floor": "Second Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "MSC Mathematics Laboratory",
+        "bounds": {
+            "topLeft": [1166.24828, 350.14687],
+            "bottomRight": [1166.24828, 350.14687]
+        },
+        "floor": "Second Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room C-12",
+        "bounds": {
+            "topLeft": [1188.49804, 351.14687],
+            "bottomRight": [1188.49804, 351.14687]
+        },
+        "floor": "Second Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room C-11",
+        "bounds": {
+            "topLeft": [1194.99797, 313.39687],
+            "bottomRight": [1194.99797, 313.39687]
+        },
+        "floor": "Second Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room C-10",
+        "bounds": {
+            "topLeft": [1194.74797, 267.14686],
+            "bottomRight": [1194.74797, 267.14686]
+        },
+        "floor": "Second Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room C-9",
+        "bounds": {
+            "topLeft": [1189.24803, 229.14686],
+            "bottomRight": [1189.24803, 229.14686]
+        },
+        "floor": "Second Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Store Room-1",
+        "bounds": {
+            "topLeft": [1164.49830, 226.39686],
+            "bottomRight": [1164.49830, 226.39686]
+        },
+        "floor": "Second Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room C-8",
+        "bounds": {
+            "topLeft": [1137.74859, 223.14686],
+            "bottomRight": [1137.74859, 223.14686]
+        },
+        "floor": "Second Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room C-7",
+        "bounds": {
+            "topLeft": [1101.74899, 231.14686],
+            "bottomRight": [1101.74899, 231.14686]
+        },
+        "floor": "Second Floor",
+        "building": "Commerce_Building",
+        "type": "room"
+    },
+    {
+        "name": "Exam Hall",
+        "bounds": {
+            "topLeft": [738.75116, 599.14686],
+            "bottomRight": [738.75116, 599.14686]
+        },
+        "floor": "Ground Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Administration Store",
+        "bounds": {
+            "topLeft": [738, 648],
+            "bottomRight": [738, 648]
+        },
+        "floor": "Ground Floor",
+        "building": "main_block",
+        "type": "room"
+    },
+    {
+        "name": "Non-Teaching common room",
+        "bounds": {
+            "topLeft": [746.50108, 672.89687],
+            "bottomRight": [746.50108, 672.89687]
+        },
+        "floor": "Ground Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Administration office",
+        "bounds": {
+            "topLeft": [816.75, 654.5],
+            "bottomRight": [816.75, 654.5]
+        },
+        "floor": "Ground Floor",
+        "building": "main_block",
+        "type": "room"
+    },
+    {
+        "name": "Principle Office",
+        "bounds": {
+            "topLeft": [817.25031, 607.39686],
+            "bottomRight": [817.25031, 607.39686]
+        },
+        "floor": "Ground Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Counselor Room",
+        "bounds": {
+            "topLeft": [822.00026, 544.14686],
+            "bottomRight": [822.00026, 544.14686]
+        },
+        "floor": "Ground Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Vice Principal-2",
+        "bounds": {
+            "topLeft": [821.00027, 525.64686],
+            "bottomRight": [821.00027, 525.64686]
+        },
+        "floor": "Ground Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Chemistry store-2",
+        "bounds": {
+            "topLeft": [739.00110, 709.39686],
+            "bottomRight": [739.00110, 709.39686]
+        },
+        "floor": "First Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Chemistry lab 1",
+        "bounds": {
+            "topLeft": [737.50112, 731.64686],
+            "bottomRight": [737.50112, 731.64686]
+        },
+        "floor": "First Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Preparation Room",
+        "bounds": {
+            "topLeft": [736.50113, 756.14686],
+            "bottomRight": [736.50113, 756.14686]
+        },
+        "floor": "First Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Fuming CH",
+        "bounds": {
+            "topLeft": [736.75113, 777.14687],
+            "bottomRight": [736.75113, 777.14687]
+        },
+        "floor": "First Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Chemistry Lab-2",
+        "bounds": {
+            "topLeft": [736.75113, 805.14687],
+            "bottomRight": [736.75113, 805.14687]
+        },
+        "floor": "First Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Classroom-S1",
+        "bounds": {
+            "topLeft": [737.00113, 833.64687],
+            "bottomRight": [737.00113, 833.64687]
+        },
+        "floor": "First Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Classroom-S2",
+        "bounds": {
+            "topLeft": [737.00113, 855.39687],
+            "bottomRight": [737.00113, 855.39687]
+        },
+        "floor": "First Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Chemistry Staff Room 2",
+        "bounds": {
+            "topLeft": [756.75091, 866.14688],
+            "bottomRight": [756.75091, 866.14688]
+        },
+        "floor": "First Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Chemistry Staff Room 1",
+        "bounds": {
+            "topLeft": [801.25032, 864.64687],
+            "bottomRight": [801.25032, 864.64687]
+        },
+        "floor": "First Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Classroom-S3",
+        "bounds": {
+            "topLeft": [819.25012, 855.89687],
+            "bottomRight": [819.25012, 855.89687]
+        },
+        "floor": "First Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Chemistry Store/Room",
+        "bounds": {
+            "topLeft": [819.75079, 823.29687],
+            "bottomRight": [819.75079, 823.29687]
+        },
+        "floor": "First Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Chemistry Lab",
+        "bounds": {
+            "topLeft": [820.25118, 786.79686],
+            "bottomRight": [820.25118, 786.79686]
+        },
+        "floor": "First Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Common Room",
+        "bounds": {
+            "topLeft": [818.50120, 718.79686],
+            "bottomRight": [818.50120, 718.79686]
+        },
+        "floor": "First Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Staff & Store Room",
+        "bounds": {
+            "topLeft": [750.00073, 894.04686],
+            "bottomRight": [750.00073, 894.04686]
+        },
+        "floor": "Second Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room-S5",
+        "bounds": {
+            "topLeft": [734.75090, 900.04687],
+            "bottomRight": [734.75090, 900.04687]
+        },
+        "floor": "Second Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Preparation Room Zoology",
+        "bounds": {
+            "topLeft": [735.75089, 932.04687],
+            "bottomRight": [735.75089, 932.04687]
+        },
+        "floor": "Second Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Store Room 2",
+        "bounds": {
+            "topLeft": [734.50090, 959.54687],
+            "bottomRight": [734.50090, 959.54687]
+        },
+        "floor": "Second Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Zoology Lab 2",
+        "bounds": {
+            "topLeft": [737.00101, 989.29687],
+            "bottomRight": [737.00101, 989.29687]
+        },
+        "floor": "Second Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room S7",
+        "bounds": {
+            "topLeft": [749.50087, 1031.54687],
+            "bottomRight": [749.50087, 1031.54687]
+        },
+        "floor": "Second Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Zoology department",
+        "bounds": {
+            "topLeft": [751.50085, 1050.54687],
+            "bottomRight": [751.50085, 1050.54687]
+        },
+        "floor": "Second Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Zoology StaffRoom",
+        "bounds": {
+            "topLeft": [767.50067, 1057.54687],
+            "bottomRight": [767.50067, 1057.54687]
+        },
+        "floor": "Second Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Geography Staff Room",
+        "bounds": {
+            "topLeft": [815.00016, 1056.04687],
+            "bottomRight": [815.00016, 1056.04687]
+        },
+        "floor": "Second Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Geography Resource Room",
+        "bounds": {
+            "topLeft": [832.49997, 1046.79687],
+            "bottomRight": [832.49997, 1046.79687]
+        },
+        "floor": "Second Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Store Room-3",
+        "bounds": {
+            "topLeft": [834.50085, 1020.59374],
+            "bottomRight": [834.50085, 1020.59374]
+        },
+        "floor": "Second Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Biotech Lab",
+        "bounds": {
+            "topLeft": [821.00100, 977.09373],
+            "bottomRight": [821.00100, 977.09373]
+        },
+        "floor": "Second Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room S4",
+        "bounds": {
+            "topLeft": [820.00101, 917.09373],
+            "bottomRight": [820.00101, 917.09373]
+        },
+        "floor": "Second Floor",
+        "building": "Science_Building",
+        "type": "room"
+    },
+    {
+        "name": "Library",
+        "bounds": {
+            "topLeft": [334.50283, 1333.59374],
+            "bottomRight": [334.50283, 1333.59374]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Research centre",
+        "bounds": {
+            "topLeft": [370.50244, 1438.09375],
+            "bottomRight": [370.50244, 1438.09375]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Mcom Staff Room",
+        "bounds": {
+            "topLeft": [255.00370, 1325.09374],
+            "bottomRight": [255.00370, 1325.09374]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "M.COM Conference Room",
+        "bounds": {
+            "topLeft": [221.00407, 1309.59374],
+            "bottomRight": [221.00407, 1309.59374]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "DR.P.A.Patil",
+        "bounds": {
+            "topLeft": [183.50448, 1328.09374],
+            "bottomRight": [183.50448, 1328.09374]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "M.COM-I",
+        "bounds": {
+            "topLeft": [184.00447, 1349.59374],
+            "bottomRight": [184.00447, 1349.59374]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "M.COM-III",
+        "bounds": {
+            "topLeft": [185.00446, 1367.09375],
+            "bottomRight": [185.00446, 1367.09375]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "M.COM-II",
+        "bounds": {
+            "topLeft": [253.00372, 1457.59375],
+            "bottomRight": [253.00372, 1457.59375]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "DR.Sathish H.O.D P.G. Dept of Commerce & Research",
+        "bounds": {
+            "topLeft": [263.00361, 1411.09375],
+            "bottomRight": [263.00361, 1411.09375]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Dept of Physics",
+        "bounds": {
+            "topLeft": [517.00085, 1523.59376],
+            "bottomRight": [517.00085, 1523.59376]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Physics Lab-1",
+        "bounds": {
+            "topLeft": [502.50100, 1643.09377],
+            "bottomRight": [502.50100, 1643.09377]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Physics Classroom",
+        "bounds": {
+            "topLeft": [472.50133, 1653.09377],
+            "bottomRight": [472.50133, 1653.09377]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Physics HOD Room",
+        "bounds": {
+            "topLeft": [451.00156, 1668.09378],
+            "bottomRight": [451.00156, 1668.09378]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Conference Room",
+        "bounds": {
+            "topLeft": [425.00185, 1570.09377],
+            "bottomRight": [425.00185, 1570.09377]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Physics Lab-2",
+        "bounds": {
+            "topLeft": [453.00154, 1553.09376],
+            "bottomRight": [453.00154, 1553.09376]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room H-3",
+        "bounds": {
+            "topLeft": [392.00221, 1600.09377],
+            "bottomRight": [392.00221, 1600.09377]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room H-2",
+        "bounds": {
+            "topLeft": [331.50287, 1632.09377],
+            "bottomRight": [331.50287, 1632.09377]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room H-1",
+        "bounds": {
+            "topLeft": [355.00261, 1723.09378],
+            "bottomRight": [355.00261, 1723.09378]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Class Room H-4",
+        "bounds": {
+            "topLeft": [412.00253, 1687.09374],
+            "bottomRight": [412.00253, 1687.09374]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Botany Lab-1",
+        "bounds": {
+            "topLeft": [620.00027, 1601.59373],
+            "bottomRight": [620.00027, 1601.59373]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Botany Lab-2",
+        "bounds": {
+            "topLeft": [646.99998, 1601.09373],
+            "bottomRight": [646.99998, 1601.09373]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Botany Staff Room",
+        "bounds": {
+            "topLeft": [632.50013, 1674.59374],
+            "bottomRight": [632.50013, 1674.59374]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Washroom for Teachers",
+        "bounds": {
+            "topLeft": [620.00027, 1707.09374],
+            "bottomRight": [620.00027, 1707.09374]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Washroom for Professors",
+        "bounds": {
+            "topLeft": [646.49998, 1706.59374],
+            "bottomRight": [646.49998, 1706.59374]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Botany Lab-3",
+        "bounds": {
+            "topLeft": [769.99864, 1607.09373],
+            "bottomRight": [769.99864, 1607.09373]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Konkani Department",
+        "bounds": {
+            "topLeft": [810.99819, 1650.59374],
+            "bottomRight": [810.99819, 1650.59374]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "TY Botany Class Rooms",
+        "bounds": {
+            "topLeft": [767.99866, 1697.59374],
+            "bottomRight": [767.99866, 1697.59374]
+        },
+        "floor": "Ground Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Computer science Staff Room",
+        "bounds": {
+            "topLeft": [759.49875, 1753.59375],
+            "bottomRight": [759.49875, 1753.59375]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Computer Science Class Room",
+        "bounds": {
+            "topLeft": [805.49825, 1757.09375],
+            "bottomRight": [805.49825, 1757.09375]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Computer Science lab-3",
+        "bounds": {
+            "topLeft": [802.49828, 1846.09376],
+            "bottomRight": [802.49828, 1846.09376]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Computer Science lab-2",
+        "bounds": {
+            "topLeft": [771.49862, 1846.09376],
+            "bottomRight": [771.49862, 1846.09376]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Computer Science lab-1",
+        "bounds": {
+            "topLeft": [747.99888, 1847.09376],
+            "bottomRight": [747.99888, 1847.09376]
+        },
+        "floor": "First Floor",
+        "building": "Old_Building",
+        "type": "room"
+    },
+    {
+        "name": "Auditorium",
+        "bounds": {
+            "topLeft": [1920.99466, 713.09373],
+            "bottomRight": [1920.99466, 713.09373]
+        },
+        "type": "room"
+    },
+    {
+        "name": "Ground",
+        "bounds": {
+            "topLeft": [1647.49764, 1171.59373],
+            "bottomRight": [1647.49764, 1171.59373]
+        }
+    },
+    {
+        "name": "two_wheeler_parking1",
+        "bounds": {
+            "topLeft": [1143.00003, 56.52902],
+            "bottomRight": [1143.00003, 56.52902]
+        }  
+    },
+    {
+        "name": "two_wheeler_parking2",
+        "bounds": {
+            "topLeft": [188.99998, 238.58519],
+            "bottomRight": [188.99998, 238.58519]
+        }
+    },
+    {
+        "name": "two_wheeler_parking3",
+        "bounds": {
+            "topLeft": [968.00001, 900.12314],
+            "bottomRight": [968.00001, 900.12314]
+        }
+    },
+    {
+        "name": "two_wheeler_parking4",
+        "bounds": {
+            "topLeft": [671.75001, 1653.59788],
+            "bottomRight": [671.75001, 1653.59788]
+        }
+    },
+    {
+        "name": "two_wheeler_parking5",
+        "bounds": {
+            "topLeft": [655.74998, 1374.84617],
+            "bottomRight": [655.74998, 1374.84617]
+        }
+    },
+    {
+        "name": "four_wheeler_parking1",
+        "bounds": {
+            "topLeft": [1108.00002, 32.01750],
+            "bottomRight": [1108.00002, 32.01750]
+        }
+    },
+    {
+        "name": "four_wheeler_parking2",
+        "bounds": {
+            "topLeft": [1386.25005, 364.42367],
+            "bottomRight": [1386.25005, 364.42367]
+        }
+    }
+] 

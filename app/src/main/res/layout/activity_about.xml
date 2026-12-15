@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="16dp"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Image at the top -->
+        <ImageView
+            android:id="@+id/about_image"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:contentDescription="College Entrance Image"
+            android:scaleType="centerCrop"
+            android:src="@drawable/entrance" />
+
+        <!-- Spacer -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="16dp" />
+
+        <!-- College Name -->
+        <TextView
+            android:id="@+id/college_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingBottom="10dp"
+            android:text="Government College of Arts, Science and Commerce, Quepem"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <!-- About Text -->
+        <TextView
+            android:id="@+id/about_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp"
+            android:textColor="@android:color/black"
+            android:paddingBottom="16dp"
+            android:text="Government College of Arts, Science and Commerce, Quepem, is a well-reputed college in Goa. It is located 2 km from Quepem town, surrounded by lush green fields. Far from the hustle and bustle of city life, its peaceful environment offers an ideal setting for students to grow intellectually, practically, and emotionally.
+
+The college is affiliated with Goa University and recognized by the University Grants Commission (UGC) under sections 2(f) and 12(B) of the UGC Act, 1956. It is managed by an Advisory Committee under the Government of Goa, with the Principal serving as the Chief Executive Officer (CEO) of the institution.
+
+In March 2016, the National Assessment and Accreditation Council (NAAC) awarded the college an A Grade, with a CGPA score of 3.23. This achievement ranks the Government College of Quepem third among all colleges in Goa and first among government colleges in the state.
+
+The college offers a wide range of undergraduate and postgraduate programs across Arts, Science, and Commerce disciplines, including B.A., B.Sc., B.Com., M.Com., and M.A. in Mathematics and Konkani (introduced in 2018-19). It promotes holistic education, encouraging students’ overall development through academics, extracurricular activities, and community engagement." />
+
+        <!-- Facilities Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Facilities provided include:"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp" />
+
+        <!-- Facility Bullet Points -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• A well-established library with over 19,000 books, 38 journals, magazines, and digital resources."
+            android:textSize="14sp"
+            android:paddingTop="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Well-equipped laboratories for various science and research programs such as Computer Labs, Botany, Chemistry, and Zoology Labs."
+            android:textSize="14sp"
+            android:paddingTop="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• A well-maintained and large playground, basketball court, a gymnasium, and a large auditorium for various events."
+            android:textSize="14sp"
+            android:paddingTop="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Seminar halls, computer labs, multipurpose halls, and a canteen."
+            android:textSize="14sp"
+            android:paddingTop="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Spanning 10 acres, the campus provides an inspiring atmosphere for learning and ranks 53rd in the National College Rankings (2017) by the Ministry of Human Resource Development, Government of India."
+            android:textSize="14sp"
+            android:paddingTop="8dp"
+            android:paddingBottom="40dp" /> <!-- extra bottom padding -->
+    </LinearLayout>
+</ScrollView>

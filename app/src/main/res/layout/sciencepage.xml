@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <!-- Faculty Member 1 Photo -->
+
+        <!-- Faculty 1 Designation -->
+        <ImageView
+            android:id="@+id/facultyImage1"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="Faculty Member Photo"
+            android:scaleType="centerCrop"
+            android:src="@drawable/filipe" />
+
+        <TextView
+            android:id="@+id/facultyDesignation1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:text="Mr.Filipe A. Rodrigues"
+            android:textColor="#000000"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/facultyDescription1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Head of Department of C.S
+                                                    Asst. Prof. in C.S"
+            android:textColor="#555555"
+            android:textSize="16sp" />
+
+        <!-- Line Separator -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:color/darker_gray" />
+
+        <!-- Faculty Member 2 Photo -->
+
+        <!-- Faculty 2 Designation -->
+        <ImageView
+            android:id="@+id/facultyImage2"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginBottom="16dp"
+            android:background="@color/darkblue"
+            android:contentDescription="Faculty Member Photo"
+            android:scaleType="centerCrop"
+            android:src="@drawable/annie" />
+
+        <TextView
+            android:id="@+id/facultyDesignation2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:text="Dr. Annie F. D’Souza  e Gomesr"
+            android:textColor="#000000"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/facultyDescription2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Student welfare committee
+                                                     Asst. Prof. in Botany"
+            android:textColor="#555555"
+            android:textSize="16sp" />
+
+
+        <!-- Line Separator -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:color/darker_gray" />
+
+        <!-- Faculty Member 3 Photo -->
+
+        <!-- Faculty 3 Designation -->
+        <ImageView
+            android:id="@+id/facultyImage3"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginBottom="16dp"
+            android:background="@color/darkblue"
+            android:contentDescription="Faculty Member Photo"
+            android:scaleType="centerCrop"
+            android:src="@drawable/hodchemistry" />
+
+        <TextView
+            android:id="@+id/facultyDesignation3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:text="Dr. Shridhar M. Gurav"
+            android:textColor="#000000"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/facultyDescription3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Head of Department of Chemistry"
+            android:textColor="#555555"
+            android:textSize="16sp" />
+
+        <!-- Line Separator -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:color/darker_gray" />
+
+        <!-- Faculty Member 4 Photo -->
+
+        <!-- Faculty 4 Designation -->
+        <ImageView
+            android:id="@+id/facultyImage5"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginBottom="16dp"
+            android:background="@color/darkblue"
+            android:contentDescription="Faculty Member Photo"
+            android:scaleType="centerCrop"
+            android:src="@drawable/pujshre" />
+
+        <TextView
+            android:id="@+id/facultyDesignation5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:text="Mrs.Pujashri Harshad Degvekar"
+            android:textColor="#000000"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/facultyDescription5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Asst. Prof. in Physics"
+            android:textColor="#555555"
+            android:textSize="16sp" />
+
+
+        <!-- Line Separator -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:color/darker_gray" />
+
+        <!-- Faculty Member 5 Photo -->
+        <!-- Faculty 5 Description -->
+        <ImageView
+            android:id="@+id/facultyImage4"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginBottom="16dp"
+            android:background="@color/darkblue"
+            android:contentDescription="Faculty Member Photo"
+            android:scaleType="centerCrop"
+            android:src="@drawable/olivia" />
+
+        <TextView
+            android:id="@+id/facultyDesignation4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:text="Mrs.Olivia Soares"
+            android:textColor="#000000"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/facultyDescription4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Asst. Prof. in C.S"
+            android:textColor="#555555"
+            android:textSize="16sp" />
+
+        <!-- Line Separator -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:color/darker_gray" />
+
+
+
+
+
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="#FAF3F3"
+    tools:context=".ActivityTimeTable">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Your Course"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#333"
+        android:layout_gravity="center"
+        android:paddingBottom="16dp" />
+
+    <!-- Scrollable Container -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.gridlayout.widget.GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:padding="8dp"
+            app:columnCount="2"
+            app:rowCount="3">
+
+            <!-- BSc Card -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_bsc"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="6dp">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        app:srcCompat="@drawable/bsc_image"
+                        android:scaleType="centerCrop"
+                        android:alpha="0.5" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="BSc"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:textColor="@android:color/white"
+                        android:layout_gravity="center"
+                        android:background="@android:color/black"
+                        android:alpha="0.7"
+                        android:padding="6dp" />
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- BCom Card -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_bcom"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="6dp">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        app:srcCompat="@drawable/bcom_image"
+                        android:scaleType="centerCrop"
+                        android:alpha="0.5" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="BCom"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:textColor="@android:color/white"
+                        android:layout_gravity="center"
+                        android:background="@android:color/black"
+                        android:alpha="0.7"
+                        android:padding="6dp" />
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- BA Card -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_ba"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="6dp">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        app:srcCompat="@drawable/ba_image"
+                        android:scaleType="centerCrop"
+                        android:alpha="0.5" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="BA"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:textColor="@android:color/white"
+                        android:layout_gravity="center"
+                        android:background="@android:color/black"
+                        android:alpha="0.7"
+                        android:padding="6dp" />
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- MCom Card -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_mcom"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="6dp">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        app:srcCompat="@drawable/mcom_image"
+                        android:scaleType="centerCrop"
+                        android:alpha="0.5" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="MCom"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:textColor="@android:color/white"
+                        android:layout_gravity="center"
+                        android:background="@android:color/black"
+                        android:alpha="0.7"
+                        android:padding="6dp" />
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- MA Card (Centered, Same Size) -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_ma"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="6dp"
+                app:layout_columnSpan="1"
+                app:layout_gravity="center_horizontal">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        app:srcCompat="@drawable/ma_image"
+                        android:scaleType="centerCrop"
+                        android:alpha="0.5" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="MA"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:textColor="@android:color/white"
+                        android:layout_gravity="center"
+                        android:background="@android:color/black"
+                        android:alpha="0.7"
+                        android:padding="6dp" />
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+
+        </androidx.gridlayout.widget.GridLayout>
+    </ScrollView>
+
+</LinearLayout>
